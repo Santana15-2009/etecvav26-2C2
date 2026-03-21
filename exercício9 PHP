@@ -1,0 +1,25 @@
+<?php
+// função que calcula a média de um vetor
+function media($v) {
+    $soma = 0; // variável pra guardar a soma
+
+    // percorre todos os números do vetor
+    for ($i = 0; $i < count($v); $i++) {
+        $soma = $soma + $v[$i];
+    }
+
+    // calcula a média
+    $media = $soma / count($v);
+
+    return $media; // retorna o resultado
+}
+
+// exemplo de uso
+$valores = [5.5, 7.0, 8.5, 6.0];
+
+// chamando a função
+$resultado = media($valores);
+
+// mostrando o resultado
+echo "A média é: " . $resultado . "\n";
+?>
