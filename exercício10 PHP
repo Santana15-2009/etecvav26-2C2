@@ -1,0 +1,22 @@
+<?php
+// função que verifica se o ano é bissexto
+function bissexto($ano) {
+
+    // condição do ano bissexto
+    if (($ano % 400 == 0) || ($ano % 4 == 0 && $ano % 100 != 0)) {
+        return true;
+    } else {
+        return false;
+    }
+}
+
+// pedindo o ano pro usuário
+$ano = (int) readline("Digite um ano: ");
+
+// chamando a função
+if (bissexto($ano)) {
+    echo "O ano $ano é bissexto\n";
+} else {
+    echo "O ano $ano não é bissexto\n";
+}
+?>
