@@ -1,0 +1,20 @@
+// função que soma de 0 até n
+function soma($n) {
+    $resultado = 0; // variável para guardar a soma
+
+    // laço para somar de 0 até n
+    for ($i = 0; $i <= $n; $i++) {
+        $resultado = $resultado + $i;
+    }
+
+    return $resultado; // retorna o valor final
+}
+
+// pedindo um número pro usuário
+$n = (int) readline("Digite um número: ");
+
+// chamando a função
+$total = soma($n);
+
+// mostrando o resultado
+echo "A soma de 0 até $n é: $total\n";
